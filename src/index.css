@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+
+
+.swiper {
+  max-width: 1050px !important;
+  width: 100% !important;
+  max-height: 620px !important;
+  height: 100% !important;
+  
+
+}
+
+
+.swiper-slide{
+  padding: 56px;
+  max-width: 1050px !important;
+  width: 100% !important;
+  max-height: 620px !important;
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F2F4F5;
+  height: 100% !important;
+
+}
+
+.swiper-pagination{
+  display: flex !important;
+  justify-content: baseline;
+  padding-bottom: 30px;
+  padding-left: 35px;
+}
+
+.swiper-pagination-bullet-active{
+  background-color: black !important;
+}
