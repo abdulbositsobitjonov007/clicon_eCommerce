@@ -99,11 +99,11 @@ function HomePage() {
                                 </a>
                                 <div className='flex items-center gap-2'>
                                     <div className='flex items-center'>
-                                        <img src="public/Star.svg" alt="" />
-                                        <img src="public/Star.svg" alt="" />
-                                        <img src="public/Star.svg" alt="" />
-                                        <img src="public/Star.svg" alt="" />
-                                        <img src="public/Star.svg" alt="" />
+                                        <img src="/Star.svg" alt="" />
+                                        <img src="/Star.svg" alt="" />
+                                        <img src="/Star.svg" alt="" />
+                                        <img src="/Star.svg" alt="" />
+                                        <img src="/Star.svg" alt="" />
                                     </div>
                                     <p> (52,677) </p>
                                 </div>
